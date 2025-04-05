@@ -45,6 +45,8 @@ La siguiente lógica fue implementada:
 - **Indicadores:** 5 LEDs que representan los niveles de llenado  
 - **Otros componentes:** resistencias, protoboard, cables de conexión, alimentación de 5V
 
+![image](https://github.com/user-attachments/assets/e478039e-ccb3-48af-a36c-21bc1514bca1)
+
 ---
 
 ## 3. Implementación y Pruebas
