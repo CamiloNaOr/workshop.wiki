@@ -66,7 +66,7 @@ La siguiente lógica fue implementada:
 
 ### Resultados de Prueba
 
--toco invertir las entradas debido a los sensores.
+- Fue necesario Invertir la logica a causa de los sensores.
 - El sistema respondió correctamente a las diferentes combinaciones de señales.
 - Los LEDs se encendieron de acuerdo con los niveles detectados.
 - Se observaron tiempos de respuesta rápidos y comportamiento estable.
